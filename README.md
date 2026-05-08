@@ -83,9 +83,6 @@ Sou **estudante de Ciência da Computação** e **estagiário no Tribunal de Con
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Edu4rdoMarques&show_icons=true&theme=transparent&rank_icon=github" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Edu4rdoMarques&layout=compact&theme=transparent" />
-
 <img height="202" src="https://streak-stats.demolab.com?user=Edu4rdoMarques&theme=transparent&hide_border=false" />
 
 <img src="https://github-profile-trophy.vercel.app/?username=Edu4rdoMarques&theme=flat&no-frame=true&margin-w=10&row=1&column=6"/>

@@ -1,4 +1,4 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=38055d&height=120&section=header"/>
+<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=a126e8&height=120&section=header"/>
 <div align="center">
 
 <div align="center">
@@ -114,4 +114,4 @@ Sou **estudante de Ciência da Computação** e **estagiário no Tribunal de Con
 
 </details>
 
- <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=38055d&height=120&section=footer"/>
+ <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=a126e8&height=120&section=footer"/>
